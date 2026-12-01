@@ -1,0 +1,32 @@
+# 预训练模型（体积大，不随仓库分发）
+bert-large-cased/
+
+# 数据集：不上传完整数据，仅保留目录结构与数据模板
+dataset/*
+!dataset/README.md
+!dataset/data_template.json
+!dataset/NYT/
+!dataset/NYT_star/
+!dataset/WebNLG/
+!dataset/WebNLG_star/
+dataset/*/*
+!dataset/NYT/.gitkeep
+!dataset/NYT_star/.gitkeep
+!dataset/WebNLG/.gitkeep
+!dataset/WebNLG_star/.gitkeep
+
+# 实验结果与训练过程文件
+**/results/
+**/*.log
+**/out.txt
+**/plgf_type.csv
+**/*_pred.json
+**/dev_pred.json
+**/test_pred.json
+**/log.txt
+**/config.txt
+
+# Python 产物
+__pycache__/
+*.pyc
+*.pyo
