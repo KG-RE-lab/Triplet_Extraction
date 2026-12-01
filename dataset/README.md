@@ -1,19 +1,23 @@
-# PLGF 数据模板说明
+# PLGF 数据说明
 
-本仓库**不包含完整数据集**（NYT / NYT_star / WebNLG / WebNLG_star），仅保留数据目录结构与一个数据模板 [`data_template.json`](./data_template.json)，展示数据格式。
+本仓库**不包含完整数据集**（NYT / NYT_star / WebNLG / WebNLG_star）。仅
+在 [`WebNLG/train_demo.json`](./WebNLG/train_demo.json) 中放置**单条样本**作为数据模板，
+用于公布数据结构；其余目录为空，完整数据请自行下载后放入对应目录。
 
 ## 数据格式
 
 JSON 数组，每个元素一个样本：
 
 ```json
-{
-    "text": "A.C. Cesena , in the Serie B League , has 23900 members and is located is Cesena .",
-    "triple_list": [
-        ["A.C. Cesena", "ground",  "Cesena"],
-        ["A.C. Cesena", "league",  "Serie B"]
-    ]
-}
+[
+    {
+        "text": "A.C. Cesena , in the Serie B League , has 23900 members and is located is Cesena .",
+        "triple_list": [
+            ["A.C. Cesena", "ground",  "Cesena"],
+            ["A.C. Cesena", "league",  "Serie B"]
+        ]
+    }
+]
 ```
 
 兼容两种三元组格式：

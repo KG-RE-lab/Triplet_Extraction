@@ -1,19 +1,12 @@
 # 预训练模型（体积大，不随仓库分发）
 bert-large-cased/
 
-# 数据集：不上传完整数据，仅保留目录结构与数据模板
+# 数据集：不上传完整数据，仅在 WebNLG 下保留一个单条样本的模板用于公布数据结构
 dataset/*
 !dataset/README.md
-!dataset/data_template.json
-!dataset/NYT/
-!dataset/NYT_star/
 !dataset/WebNLG/
-!dataset/WebNLG_star/
-dataset/*/*
-!dataset/NYT/.gitkeep
-!dataset/NYT_star/.gitkeep
-!dataset/WebNLG/.gitkeep
-!dataset/WebNLG_star/.gitkeep
+dataset/WebNLG/*
+!dataset/WebNLG/train_demo.json
 
 # 实验结果与训练过程文件
 **/results/

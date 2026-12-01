@@ -1,0 +1,22 @@
+[
+    {
+        "text": "A.C. Cesena , in the Serie B League , has 23900 members and is located is Cesena .",
+        "triple_list": [
+            [
+                "A.C. Cesena",
+                "ground",
+                "Cesena"
+            ],
+            [
+                "A.C. Cesena",
+                "league",
+                "Serie B"
+            ],
+            [
+                "A.C. Cesena",
+                "numberOfMembers",
+                "23900"
+            ]
+        ]
+    }
+]
